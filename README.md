@@ -13,16 +13,6 @@ I am a Financial Technology student at the University of Delaware, graduating in
 
 ## My skills
 
-<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
-
-| Skill | My level (1–5) |
-| --- | --- |
-| Excel | 3 |
-| Python | 1 |
-| Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
-
 
 ## My projects
 
