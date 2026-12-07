@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Can a Team of Trees Beat One Tree? | Zach Solomon</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f1f5f9;
+            color: #334155;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e3a5f);
+            color: white;
+            padding: 65px 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #dbeafe;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #dbeafe;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .back-link:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+        }
+
+        h2 {
+            color: #1e3a5f;
+            font-size: 25px;
+            margin-bottom: 22px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #dbeafe;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background-color: #eaf1f9;
+            color: #1e3a5f;
+            border: 1px solid #dbeafe;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background-color: #1e3a5f;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-button:hover {
+            background-color: #2563a6;
+        }
+
+        .bottom-navigation {
+            text-align: center;
+            margin: 35px 0;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 40px 20px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            header p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 22px;
+            }
+
+            main {
+                padding: 0 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a class="back-link" href="../index.html">
+            &larr; Back to my portfolio
+        </a>
+
+        <h1>Can a Team of Trees Beat One Tree?</h1>
+
+        <p>Customer Churn Prediction | Python &amp; Random Forests</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>The Business Question</h2>
+
+            <p>
+                Can we predict customer churn more accurately
+                than with a single decision tree?
+            </p>
+        </section>
+
+        <section>
+            <h2>What I Did</h2>
+
+            <p>
+                I trained a random forest consisting of hundreds
+                of decision trees. Each tree votes on the prediction,
+                and the majority wins.
+            </p>
+        </section>
+
+        <section>
+            <h2>What I Found</h2>
+
+            <p>
+                The random forest was more accurate on new
+                customers than a single decision tree because
+                the individual trees' mistakes cancel out.
+            </p>
+        </section>
+
+        <section>
+            <h2>Why It Matters</h2>
+
+            <p>
+                Better predictions mean the company can contact
+                the right customers and waste less money.
+            </p>
+        </section>
+
+        <section>
+            <h2>Tools</h2>
+
+            <div class="skills">
+                <span class="tag">Python</span>
+                <span class="tag">scikit-learn</span>
+                <span class="tag">RandomForestClassifier</span>
+            </div>
+        </section>
+
+        <div class="bottom-navigation">
+            <a class="contact-button" href="../index.html">
+                &larr; Back to my portfolio
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Zach Solomon | Professional Portfolio</p>
+    </footer>
+
+</body>
+</html>
