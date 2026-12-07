@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zach Solomon | Professional Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f1f5f9;
+            color: #334155;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e3a5f);
+            color: white;
+            padding: 65px 25px;
+            text-align: center;
+        }
+
+        .profile-photo {
+            width: 155px;
+            height: 155px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid white;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #dbeafe;
+        }
+
+        nav {
+            background-color: #ffffff;
+            padding: 18px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            border-bottom: 1px solid #dbe2ea;
+        }
+
+        nav a {
+            color: #1e3a5f;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+            scroll-margin-top: 20px;
+        }
+
+        h2 {
+            color: #1e3a5f;
+            font-size: 25px;
+            margin-bottom: 22px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #dbeafe;
+        }
+
+        h3 {
+            color: #0f172a;
+            font-size: 19px;
+            margin-bottom: 5px;
+        }
+
+        h4 {
+            color: #1e3a5f;
+            margin: 20px 0 10px;
+        }
+
+        .entry {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .position {
+            font-weight: bold;
+            color: #2563a6;
+        }
+
+        .date {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 22px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 7px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background-color: #eaf1f9;
+            color: #1e3a5f;
+            border: 1px solid #dbeafe;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .project-card {
+            display: block;
+            background-color: #f8fafc;
+            border: 1px solid #dbe2ea;
+            border-radius: 10px;
+            padding: 25px;
+            text-decoration: none;
+            color: #334155;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 15px rgba(15, 23, 42, 0.12);
+            border-color: #2563a6;
+        }
+
+        .project-card h3 {
+            color: #1e3a5f;
+            margin-bottom: 10px;
+        }
+
+        .project-link {
+            display: inline-block;
+            color: #2563a6;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background-color: #1e3a5f;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-button:hover {
+            background-color: #2563a6;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 40px 20px;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            header p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 22px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                gap: 15px;
+            }
+
+            main {
+                padding: 0 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img
+            class="profile-photo"
+            src="https://github.com/user-attachments/assets/ce8ceb00-7d13-4735-9171-b6cf00353968"
+            alt="Zach Solomon"
+        >
+
+        <h1>Zach Solomon</h1>
+        <p>Financial Technology Student | Finance &amp; Data Analytics | Class of 2027</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I am a Financial Technology student at the University
+                of Delaware with experience in financial analysis,
+                data analytics, accounting, and tax preparation.
+                My internship and academic experiences have allowed
+                me to apply analytical and technical skills to
+                financial data and business challenges. I also serve
+                as Treasurer and Captain of the University of
+                Delaware AAU Club Hockey team.
+            </p>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+
+            <div class="entry">
+                <h3>The Kahan Group CPA’s LLC</h3>
+                <p class="position">Tax Intern</p>
+                <p class="date">
+                    May 2026 – August 2026 | Melville, NY
+                </p>
+
+                <ul>
+                    <li>
+                        Prepared individual and business tax returns
+                        with attention to accurate reporting and
+                        tax compliance.
+                    </li>
+                    <li>
+                        Performed bookkeeping and bank reconciliations
+                        while maintaining accurate client financial
+                        records.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <h3>Nawrocki Smith LLP</h3>
+                <p class="position">Data Analytics Intern</p>
+                <p class="date">
+                    May 2025 – August 2025 | Hauppauge, NY
+                </p>
+
+                <ul>
+                    <li>
+                        Used Excel to organize financial data,
+                        compile audit findings, file invoices,
+                        and support insurance consulting projects.
+                    </li>
+                    <li>
+                        Managed multiple audit and tax assignments
+                        while meeting deadlines and maintaining
+                        accuracy across client projects.
+                    </li>
+                </ul>
+            </div>
+
+            <h2>Leadership &amp; Involvement</h2>
+
+            <div class="entry">
+                <h3>University of Delaware AAU Club Hockey</h3>
+                <p class="position">Treasurer &amp; Captain</p>
+
+                <ul>
+                    <li>
+                        Managed team budgets and financial records
+                        to support financial stability.
+                    </li>
+                    <li>
+                        Earned league MVP honors while serving
+                        in a team leadership role.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <h3>Kappa Alpha Order</h3>
+                <p class="position">Housing Coordinator</p>
+
+                <ul>
+                    <li>
+                        Coordinated member communication,
+                        addressed concerns, and resolved conflicts.
+                    </li>
+                    <li>
+                        Organized housing events that increased
+                        member participation by 25%.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <div class="entry">
+                <h3>University of Delaware</h3>
+
+                <p class="position">
+                    Bachelor of Science in Financial Technology
+                </p>
+
+                <p class="date">Expected Graduation: May 2027</p>
+            </div>
+
+            <div class="entry">
+                <h3>Securities Industry Essentials (SIE) Exam</h3>
+                <p class="date">Expected December 2026</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills &amp; Relevant Coursework</h2>
+
+            <h4>Technical Skills</h4>
+
+            <div class="skills">
+                <span class="tag">Microsoft Excel</span>
+                <span class="tag">Microsoft Access</span>
+                <span class="tag">Tableau</span>
+                <span class="tag">Python</span>
+                <span class="tag">QuickBooks</span>
+            </div>
+
+            <h4>Accounting &amp; Finance</h4>
+
+            <div class="skills">
+                <span class="tag">Financial Analysis</span>
+                <span class="tag">Tax Preparation</span>
+                <span class="tag">Bookkeeping</span>
+                <span class="tag">Bank Reconciliations</span>
+            </div>
+
+            <h4>Relevant Coursework</h4>
+
+            <div class="skills">
+                <span class="tag">Investments</span>
+                <span class="tag">Crypto Trading</span>
+                <span class="tag">Python Programming</span>
+                <span class="tag">Machine Learning and Options Trading</span>
+                <span class="tag">Unstructured Data Analytics</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="entry">
+                <h3>Customer Engagement Analysis | Gore</h3>
+
+                <ul>
+                    <li>
+                        Analyzed customer survey data to identify
+                        engagement trends and evaluate communication
+                        effectiveness.
+                    </li>
+                    <li>
+                        Presented data-driven recommendations
+                        to improve customer outreach.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="project-grid">
+
+                <a class="project-card" href="projects/project-1.html">
+                    <h3>My First Project</h3>
+                    <span class="project-link">View Project &rarr;</span>
+                </a>
+
+                <a class="project-card" href="projects/project-2.html">
+                    <h3>My Second Project</h3>
+                    <span class="project-link">View Project &rarr;</span>
+                </a>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <!-- Replace YOUR_LINKEDIN_URL with your actual LinkedIn
+                 profile URL before publishing. No LinkedIn URL
+                 was provided in the résumé. -->
+
+            <a
+                class="contact-button"
+                href="YOUR_LINKEDIN_URL"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Connect on LinkedIn
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Zach Solomon | Professional Portfolio</p>
+    </footer>
+
+</body>
+</html>
